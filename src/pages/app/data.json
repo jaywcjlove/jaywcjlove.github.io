@@ -1,5 +1,11 @@
 [
   {
+    "name": "Jumpro",
+    "platform": "macOS",
+    "icon": "/appicon/jumpro.png",
+    "path": "https://wangchujiang.com/jumpro/"
+  },
+  {
     "name": "DockLift",
     "platform": "macOS",
     "icon": "/appicon/dock-lift.png",
