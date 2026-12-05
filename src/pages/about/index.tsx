@@ -20,6 +20,7 @@ import { ReactComponent as LaunchigniterIcon } from '../../assets/launchigniter.
 import { ReactComponent as DevhuntIcon } from '../../assets/devhunt.svg';
 import { ReactComponent as UneedIcon } from '../../assets/uneed.svg';
 import { ReactComponent as YoutubeIcon } from '../../assets/youtube.svg';
+import { ReactComponent as GoogleIcon } from '../../assets/googleprofile.svg';
 import OpenhuntsIcon from '../../assets/openhunts.png';
 import GreenrocketIcon from '../../assets/greenrocket.png';
 import NxgntoolsIcon from '../../assets/nxgntools.jpg';
@@ -130,6 +131,12 @@ export const Component: FC<PropsWithChildren> = () => {
           <a href="https://weibo.com/pc175" target="_blank">
             <WeiboIcon />
             微博
+          </a>
+        </li>
+        <li>
+          <a href="https://profile.google.com/@jaywcjlove" target="_blank">
+            <GoogleIcon />
+            Google Profile
           </a>
         </li>
         <li>
