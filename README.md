@@ -63,7 +63,7 @@ October 2023
     <br/>
     <div>
         <a href="https://geetree.app">
-            <img alt="SubList" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
+            <img alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
         </a>
         <br/>
         <a href="https://geetree.app"><b>Geetree</b> - The professional Git client, rendered entirely on the GPU.</a><br/>
