@@ -71,8 +71,23 @@ export const Component: FC<PropsWithChildren> = () => {
 
         <div style={{ lineHeight: '1.5rem' }}>
           <div>
+            <a href="https://geetree.app" target="_blank">
+              <img src="/sponsor/geetree.app.png" alt="geetree" style={{ width: "100%" }} />
+            </a>
+          </div>
+          <div>
+            <a href="https://geetree.app" target="_blank"><b>Geetree</b> - The professional Git client, rendered entirely on the GPU.</a>
+          </div>
+          <div style={{ lineHeight: '1rem' }}>
+            <a href="https://geetree.app" target="_blank" style={{ fontSize: 12 }}>Built for huge repositories: millions of commits open in a second, instant search, JetBrains-grade diff and merge. Free.</a>
+          </div>
+        </div>
+
+
+        <div style={{ lineHeight: '1.5rem' }}>
+          <div>
             <a href="https://amical.ai/?utm_source=awesome-mac" target="_blank">
-              <img src="/sponsor/amical.ai.jpg" alt="amical" width="250" />
+              <img src="/sponsor/amical.ai.jpg" alt="amical" style={{ width: "100%" }} />
             </a>
           </div>
           <div>
@@ -87,7 +102,7 @@ export const Component: FC<PropsWithChildren> = () => {
         <div style={{ lineHeight: '1.5rem' }}>
           <div>
             <a href="https://www.enconvo.com/" target="_blank">
-              <img src="/sponsor/enconvo.com.png" alt="enconvo" width="250" />
+              <img src="/sponsor/enconvo.com.png" alt="enconvo" style={{ width: "100%" }} />
             </a>
           </div>
           <div>
@@ -102,7 +117,7 @@ export const Component: FC<PropsWithChildren> = () => {
         <div style={{ lineHeight: '1.5rem' }}>
           <div>
             <a href="https://getapps.cafe/" target="_blank">
-              <img src="/sponsor/getapps.cafe.png" alt="getapps.cafe" width="250" />
+              <img src="/sponsor/getapps.cafe.png" alt="getapps.cafe" style={{ width: "100%" }} />
             </a>
           </div>
           <div>
@@ -117,7 +132,7 @@ export const Component: FC<PropsWithChildren> = () => {
         <div style={{ lineHeight: '1.5rem' }}>
           <div>
             <a href="https://apps.apple.com/app/apple-store/id6757860829?pt=80185800&ct=jay&mt=8" target="_blank">
-              <img src="/sponsor/SubList.jpg" width="250" />
+              <img src="/sponsor/SubList.jpg" style={{ width: "100%" }} />
             </a>
           </div>
           <div>
@@ -132,7 +147,7 @@ export const Component: FC<PropsWithChildren> = () => {
         <div style={{ lineHeight: '1.5rem' }}>
           <div>
             <a href="https://doloffer.com" target="_blank">
-              <img src="/sponsor/doloffer.jpg" width="250" />
+              <img src="/sponsor/doloffer.jpg" style={{ width: "100%" }} />
             </a>
           </div>
           <div>
@@ -146,7 +161,7 @@ export const Component: FC<PropsWithChildren> = () => {
         <div style={{ lineHeight: '1.5rem' }}>
           <div>
             <a href="https://hipixel.5km.tech/" target="_blank">
-              <img src="/sponsor/HiPixel.jpeg" width="250" alt="HiPixel" />
+              <img src="/sponsor/HiPixel.jpeg" style={{ width: "100%" }} alt="HiPixel" />
             </a>
           </div>
           <div>
@@ -160,7 +175,7 @@ export const Component: FC<PropsWithChildren> = () => {
         <div style={{ lineHeight: '1.5rem' }}>
           <div>
             <a href="https://ip.im/" target="_blank">
-              <img src="/sponsor/ip.im.png" width="250" alt="IP.IM" />
+              <img src="/sponsor/ip.im.png" style={{ width: "100%" }} alt="IP.IM" />
             </a>
           </div>
           <div>
@@ -174,7 +189,7 @@ export const Component: FC<PropsWithChildren> = () => {
         <div style={{ lineHeight: '1.5rem' }}>
           <div>
             <a href="https://screensage.pro/" target="_blank">
-              <img src="/sponsor/screensage.png" width="250" />
+              <img src="/sponsor/screensage.png" style={{ width: "100%" }} />
             </a>
           </div>
           <div>
@@ -188,7 +203,7 @@ export const Component: FC<PropsWithChildren> = () => {
         <div style={{ lineHeight: '1.5rem' }}>
           <div>
             <a href="https://pawakalabs.com/products/fakey/" target="_blank">
-              <img src="/sponsor/fakey.png" width="250" alt="Fakey - Manga Translator" />
+              <img src="/sponsor/fakey.png" style={{ width: "100%" }} alt="Fakey - Manga Translator" />
             </a>
           </div>
           <div>
@@ -202,6 +217,7 @@ export const Component: FC<PropsWithChildren> = () => {
         <div style={{ lineHeight: '1.5rem' }}>
           <div>
             <a href="https://zenquery.app/?utm_source=github&utm_medium=referral&utm_campaign=awesome-mac" target="_blank">
+              <img src="/sponsor/zenquery.png" style={{ width: "100%" }} alt="ZenQuery" />
               <img src="/sponsor/zenquery.png" width="250" alt="ZenQuery" />
             </a>
           </div>
@@ -216,7 +232,7 @@ export const Component: FC<PropsWithChildren> = () => {
         <div style={{ lineHeight: '1.5rem' }}>
           <div>
             <a href="https://tuple.app/awesome-mac" target="_blank">
-              <img src="/sponsor/tuple.app.png" width="250" alt="Tuple" />
+              <img src="/sponsor/tuple.app.png" style={{ width: "100%" }} alt="Tuple" />
             </a>
           </div>
           <div>
@@ -230,7 +246,7 @@ export const Component: FC<PropsWithChildren> = () => {
         <div style={{ lineHeight: '1.5rem' }}>
           <div>
             <a href="https://warp.dev/awesome-mac" target="_blank">
-              <img src="/sponsor/warp-banner.png" width="250" alt="Warp" />
+              <img src="/sponsor/warp-banner.png" style={{ width: "100%" }} alt="Warp" />
             </a>
           </div>
           <div>

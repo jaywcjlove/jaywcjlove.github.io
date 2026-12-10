@@ -62,6 +62,15 @@ October 2023
     <br/>
     <br/>
     <div>
+        <a href="https://geetree.app">
+            <img alt="SubList" width="400" src="https://jaywcjlove.github.io/sponsor/amical.ai.jpg">
+        </a>
+        <br/>
+        <a href="https://geetree.app"><b>Geetree</b> - The professional Git client, rendered entirely on the GPU.</a><br/>
+        <a href="https://geetree.app">Built for huge repositories: millions of commits open in a second, instant search, JetBrains-grade diff and merge. Free.</a>
+    </div>
+    <br/><br/>
+    <div>
         <a href="https://amical.ai/?utm_source=awesome-mac">
             <img alt="SubList" width="400" src="https://jaywcjlove.github.io/sponsor/amical.ai.jpg">
         </a>
