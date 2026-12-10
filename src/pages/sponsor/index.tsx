@@ -72,7 +72,7 @@ export const Component: FC<PropsWithChildren> = () => {
         <div style={{ lineHeight: '1.5rem' }}>
           <div>
             <a href="https://geetree.app" target="_blank">
-              <img src="/sponsor/geetree.app.png" alt="geetree" style={{ width: "100%" }} />
+              <img src="/sponsor/geetree.app.jpg" alt="geetree" style={{ width: "100%" }} />
             </a>
           </div>
           <div>
