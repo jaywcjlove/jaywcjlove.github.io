@@ -218,7 +218,6 @@ export const Component: FC<PropsWithChildren> = () => {
           <div>
             <a href="https://zenquery.app/?utm_source=github&utm_medium=referral&utm_campaign=awesome-mac" target="_blank">
               <img src="/sponsor/zenquery.png" style={{ width: "100%" }} alt="ZenQuery" />
-              <img src="/sponsor/zenquery.png" width="250" alt="ZenQuery" />
             </a>
           </div>
           <div>

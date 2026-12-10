@@ -149,7 +149,7 @@ October 2023
     <br/><br/>
     <div>
         <a href="https://tuple.app/awesome-mac">
-            <img alt="Zenquery sponsorship" width="400" src="https://jaywcjlove.github.io/sponsor/tuple.app.png">
+            <img alt="Tuple" width="400" src="https://jaywcjlove.github.io/sponsor/tuple.app.png">
         </a>
         <br/>
         <a href="https://tuple.app/awesome-mac">Tuple, the premier screen sharing app for developers on macOS and Windows.</a>
@@ -157,7 +157,7 @@ October 2023
     <br/><br/>
     <div>
         <a href="https://zenquery.app/?utm_source=github&utm_medium=referral&utm_campaign=awesome-mac">
-            <img alt="Zenquery sponsorship" width="400" src="https://jaywcjlove.github.io/sponsor/zenquery.png">
+            <img alt="Zenquery sponsorship" width="400" src="https://jaywcjlove.github.io/sponsor/zenquery.png" />
         </a>
         <br/>
         <a href="https://zenquery.app/?utm_source=github&utm_medium=referral&utm_campaign=awesome-mac"><b>ZenQuery</b>, Instant Q/A on your data files (CSV, JSON, Excel, Parquet)</a>
