@@ -63,7 +63,7 @@ October 2023
     <br/>
     <div>
         <a href="https://constly.com">
-            <img alt="Geetree" width="400" alt="Constly" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
+            <img alt="Geetree" width="400" alt="Constly" src="https://jaywcjlove.github.io/sponsor/constly-en.png">
         </a>
         <br/>
         <a href="https://constly.com"><b>Constly</b> - The WYSIWYG Markdown editor that only changes what you edit.</a><br/>
