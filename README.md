@@ -62,6 +62,15 @@ October 2023
     <br/>
     <br/>
     <div>
+        <a href="https://constly.com">
+            <img alt="Geetree" width="400" alt="Constly" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
+        </a>
+        <br/>
+        <a href="https://constly.com"><b>Constly</b> - The WYSIWYG Markdown editor that only changes what you edit.</a><br/>
+        <a href="https://constly.com">Renders as you type. Free to use, no account needed, on macOS, Windows and Linux.</a>
+    </div>
+    <br/><br/>
+    <div>
         <a href="https://geetree.app">
             <img alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
         </a>

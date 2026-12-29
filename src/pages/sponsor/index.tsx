@@ -71,6 +71,22 @@ export const Component: FC<PropsWithChildren> = () => {
 
         <div style={{ lineHeight: '1.5rem' }}>
           <div>
+            <a href="https://constly.com" target="_blank">
+              <img src="/sponsor/constly-en.png" alt="Constly" style={{ width: "100%" }} />
+            </a>
+          </div>
+          <div>
+            <a href="https://constly.com" target="_blank"><b>Constly</b> - The WYSIWYG Markdown editor that only changes what you edit.</a>
+          </div>
+          <div style={{ lineHeight: '1rem' }}>
+            <a href="https://constly.com" target="_blank" style={{ fontSize: 12 }}>Renders as you type. Free to use, no account needed, on macOS, Windows and Linux.</a>
+          </div>
+        </div>
+
+
+
+        <div style={{ lineHeight: '1.5rem' }}>
+          <div>
             <a href="https://geetree.app" target="_blank">
               <img src="/sponsor/geetree.app.jpg" alt="geetree" style={{ width: "100%" }} />
             </a>
