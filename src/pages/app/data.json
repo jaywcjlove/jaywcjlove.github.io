@@ -1,5 +1,11 @@
 [
   {
+    "name": "Storbit",
+    "platform": "macOS",
+    "icon": "/appicon/storbit.png",
+    "path": "https://wangchujiang.com/storbit/"
+  },
+  {
     "name": "Jumpro",
     "platform": "macOS",
     "icon": "/appicon/jumpro.png",
